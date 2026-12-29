@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Serious Sam: The Second Encounter",
+  "system": "PC (Windows)",
+  "type": "port",
+  "project": "SeriousSamPS4",
+  "status": "released",
+  "targets": [
+    "PS4"
+  ],
+  "maintainers": [
+    {
+      "name": "NichlasEk",
+      "link": "https://github.com/NichlasEk"
+    }
+  ],
+  "notes": "Experimental alpha. Install the matching game package, support archive and original game resources. The alpha was tested in shadPS4.",
+  "links": [
+    {
+      "label": "Releases",
+      "url": "https://github.com/NichlasEk/SeriousSamPS4/releases"
+    }
+  ],
+  "toolchain": "Serious Engine"
+}
